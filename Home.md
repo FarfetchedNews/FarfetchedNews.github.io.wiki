@@ -1,0 +1,1 @@
+If you're here you probably already know what you are doing. If you somehow got here without figuring out what Farfetched News is you should simply visit the actual site and find out for yourself.
